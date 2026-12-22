@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript | Web Technology Academic Portfolio · 2026</title>
+  <meta name="description" content="JavaScript concepts, practical source code, live interactive demonstrations, explanations, and output screenshots on one scrollable page.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Web Technology Portfolio Home">
+        <span class="brand-mark">WT</span>
+        <span>Web Tech Portfolio <span class="brand-sub">· 2026</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Me</a></li>
+          <li><a class="nav-link" href="html-css.html">HTML &amp; CSS</a></li>
+          <li><a class="nav-link active" href="javascript.html">JavaScript</a></li>
+          <li><a class="nav-link" href="nodejs.html">Node.js</a></li>
+          <li><a class="nav-link" href="react.html">React.js</a></li>
+          <li><a class="nav-link" href="evaluations.html">Evaluations</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>JavaScript</span>
+        </div>
+        <span class="eyebrow">Module 02 · Client-Side Interactivity</span>
+        <h1>JavaScript</h1>
+        <p class="hero-lead">
+          Core JavaScript concepts, practical code implementations, explanations, live interactive runners, and screenshot placeholders displayed together on a single scrollable page.
+        </p>
+        <div class="hero-meta-row">
+          <span class="meta-pill">12 Core Concepts</span>
+          <span class="meta-pill">4 Live Interactive Demos</span>
+          <span class="meta-pill">Syntax Highlighting + Copy Code</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-toc" aria-label="Page sections">
+      <div class="container">
+        <ul class="toc-list">
+          <li class="toc-label">Jump to:</li>
+          <li><a class="toc-link active" href="#introduction">A. Introduction</a></li>
+          <li><a class="toc-link" href="#concepts">B. Concepts (12)</a></li>
+          <li><a class="toc-link" href="#practicals">C. Practicals &amp; Live Demos</a></li>
+          <li><a class="toc-link" href="#outcomes">D. Learning Outcomes</a></li>
+          <li><a class="toc-link" href="#conclusion">E. Conclusion</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- A. INTRODUCTION -->
+    <section class="section section-light" id="introduction">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section A</span>
+          <h2>Introduction to JavaScript</h2>
+          <p>
+            <strong>JavaScript</strong> is the programming language of the web that adds logic, interactivity, and dynamic content updates directly inside browsers — and on servers via runtimes such as Node.js.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card card-static">
+            <h3>Dynamic Behaviour</h3>
+            <p style="margin-top:0.5rem;font-size:0.93rem;color:var(--text-muted);">Reads user input, calculates results, and updates the Document Object Model (DOM) without reloading the page.</p>
+          </article>
+          <article class="card card-static">
+            <h3>Event-Driven Model</h3>
+            <p style="margin-top:0.5rem;font-size:0.93rem;color:var(--text-muted);">Responds to clicks, keystrokes, form submissions, and timers using event listeners and callback functions.</p>
+          </article>
+          <article class="card card-static">
+            <h3>Validation &amp; Logic</h3>
+            <p style="margin-top:0.5rem;font-size:0.93rem;color:var(--text-muted);">Checks form data on the client side for immediate feedback before sending requests to a backend server.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. CONCEPTS (12) -->
+    <section class="section section-white" id="concepts">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section B</span>
+          <h2>Concepts Covered</h2>
+          <p>Twelve foundational JavaScript topics with concise notes and copy-ready code examples.</p>
+        </div>
+
+        <div class="concept-grid">
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">01</span><h3>Variables</h3></div>
+            <p>Modern JavaScript uses <code>const</code> (block-scoped, cannot be reassigned) by default, and <code>let</code> (block-scoped, reassignable). Avoid legacy <code>var</code> in new code.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">variables.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">const course = "Web Technology";
+let score = 0;
+score = 10;</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">02</span><h3>Data Types</h3></div>
+            <p>Primitive types include <code>string</code>, <code>number</code>, <code>boolean</code>, <code>undefined</code>, <code>null</code>, <code>symbol</code>, and <code>bigint</code>. Reference types include objects, arrays, and functions.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">types.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">const name = "Student";   // string
+const year = 2026;        // number
+const active = true;      // boolean
+typeof name;              // "string"</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">03</span><h3>Operators</h3></div>
+            <p>Arithmetic (<code>+ - * / %</code>), assignment (<code>= +=</code>), strict comparison (<code>=== !==</code>), and logical operators (<code>&amp;&amp; || !</code>) form JavaScript expressions.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">operators.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">const isEqual = (5 === "5"); // false (strict check)
+const canPass = (marks >= 40 && attendance >= 75);</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">04</span><h3>Conditional Statements</h3></div>
+            <p><code>if</code>, <code>else if</code>, <code>else</code>, and <code>switch</code> direct execution along different branches depending on boolean conditions.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">conditions.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">if (marks >= 75) {
+  console.log("Distinction");
+} else if (marks >= 40) {
+  console.log("Pass");
+} else {
+  console.log("Needs Improvement");
+}</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">05</span><h3>Loops</h3></div>
+            <p>Loops repeat blocks of code: <code>for</code>, <code>while</code>, <code>do...while</code>, and <code>for...of</code> for iterating over arrays cleanly.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">loops.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">for (let i = 1; i <= 5; i++) {
+  console.log("Step:", i);
+}</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">06</span><h3>Functions</h3></div>
+            <p>Reusable blocks of logic declared as standard functions or concise ES6 arrow functions accepting parameters and returning values.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">functions.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">const add = (a, b) => a + b;
+console.log(add(4, 6)); // 10</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">07</span><h3>Arrays</h3></div>
+            <p>Ordered collections manipulated with helper methods like <code>push()</code>, <code>map()</code>, <code>filter()</code>, and <code>reduce()</code>.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">arrays.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">const nums = [10, 25, 30, 45];
+const evens = nums.filter((n) => n % 2 === 0); // [10, 30]</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">08</span><h3>Objects</h3></div>
+            <p>Key–value collections used to model structured entities such as students, courses, or API JSON responses.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">objects.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">const student = { name: "[Name]", branch: "CSE", year: 2026 };
+console.log(student.branch); // "CSE"</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">09</span><h3>DOM Manipulation</h3></div>
+            <p>Select elements with <code>querySelector()</code> or <code>getElementById()</code>, then update text, styles, classes, or create new child nodes dynamically.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">dom.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">const title = document.querySelector("#heading");
+title.textContent = "Updated dynamically!";</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">10</span><h3>Events</h3></div>
+            <p><code>addEventListener()</code> attaches handlers for clicks, typing, submitting, and page loading without mixing JS inside HTML attributes.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">events.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">button.addEventListener("click", () => {
+  console.log("Button clicked");
+});</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">11</span><h3>Form Validation</h3></div>
+            <p>Intercept the <code>submit</code> event using <code>event.preventDefault()</code>, inspect input values with checks or regular expressions, and display clear feedback.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">validation.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  if (!email.value.includes("@")) alert("Invalid email");
+});</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">12</span><h3>Asynchronous JavaScript <span style="font-size:0.78rem;color:var(--text-muted);font-weight:500;">(If Covered)</span></h3></div>
+            <p>Handles non-blocking operations such as API calls and timers using Promises and <code>async</code> / <code>await</code>. <em>(Mark as covered or optional based on your syllabus.)</em></p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">async.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-js">async function loadData(url) {
+  const res = await fetch(url);
+  return await res.json();
+}</code></pre>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. PRACTICAL IMPLEMENTATIONS WITH LIVE INTERACTIVE DEMOS -->
+    <section class="section section-light" id="practicals">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section C</span>
+          <h2>Practical Implementations &amp; Live Demonstrations</h2>
+          <p>
+            Test each JavaScript example live right inside the page! Replace source code or screenshot placeholders whenever updating with your specific lab programs.
+          </p>
+        </div>
+
+        <div class="practical-stack">
+          <!-- JS PRACTICAL 01: CALCULATOR -->
+          <article class="practical-card">
+            <div class="practical-header">
+              <div>
+                <div class="practical-num">Practical 01 · Live Interactive Demo</div>
+                <h3>Arithmetic Calculator Using Operators &amp; Switch Statement</h3>
+              </div>
+              <span class="status-badge status-ready">Interactive Runner Active</span>
+            </div>
+            <div class="practical-body">
+              <div class="practical-meta-grid">
+                <div class="meta-box">
+                  <div class="meta-box-label">Aim</div>
+                  <p>To implement a simple browser calculator accepting two numeric inputs and performing arithmetic operations based on user selection.</p>
+                </div>
+                <div class="meta-box">
+                  <div class="meta-box-label">Problem Statement</div>
+                  <p>Validate numeric inputs, handle division by zero gracefully, and display the computed result using a <code>switch</code> statement.</p>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Complete JavaScript Code</div>
+                <div class="code-block">
+                  <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">calculator.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+                  <pre><code class="language-js">function calculate(a, b, op) {
+  if (Number.isNaN(a) || Number.isNaN(b)) {
+    return "Please enter valid numbers.";
+  }
+  switch (op) {
+    case "+": return a + b;
+    case "-": return a - b;
+    case "*": return a * b;
+    case "/": return b === 0 ? "Cannot divide by zero" : (a / b).toFixed(4);
+    default:  return "Unknown operator";
+  }
+}</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Live Interactive Demonstration</div>
+                <div class="demo-panel">
+                  <div class="demo-row">
+                    <div class="demo-field">
+                      <label for="demo-num-a">First Number</label>
+                      <input type="number" id="demo-num-a" value="24" step="any">
+                    </div>
+                    <div class="demo-field" style="max-width:140px;">
+                      <label for="demo-op">Operator</label>
+                      <select id="demo-op">
+                        <option value="+">+ (Add)</option>
+                        <option value="-">− (Subtract)</option>
+                        <option value="*">× (Multiply)</option>
+                        <option value="/">÷ (Divide)</option>
+                      </select>
+                    </div>
+                    <div class="demo-field">
+                      <label for="demo-num-b">Second Number</label>
+                      <input type="number" id="demo-num-b" value="6" step="any">
+                    </div>
+                    <button type="button" id="demo-calc-btn" class="btn btn-dark">Calculate</button>
+                  </div>
+                  <div class="demo-output" id="demo-calc-out">Click "Calculate" to view live output.</div>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Explanation</div>
+                <ol class="explanation-list">
+                  <li><code>parseFloat()</code> reads numeric input from HTML input fields, and <code>Number.isNaN()</code> guards against blank entries.</li>
+                  <li>A <code>switch</code> statement selects the correct arithmetic operation cleanly, including checking <code>b === 0</code> before dividing.</li>
+                </ol>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Output Screenshot Placeholder</div>
+                <div class="output-box">
+                  <img src="assets/screenshots/javascript-placeholder.svg" alt="JavaScript Practical 01 output placeholder">
+                  <div class="output-caption"><span>Save your screenshot as <code>assets/screenshots/js-practical-01.png</code></span></div>
+                </div>
+              </div>
+
+              <div class="result-banner"><strong>Result:</strong> Executed arithmetic calculations interactively in the browser with input and divide-by-zero checks.</div>
+            </div>
+          </article>
+
+          <!-- JS PRACTICAL 02: ARRAYS & LOOPS -->
+          <article class="practical-card">
+            <div class="practical-header">
+              <div>
+                <div class="practical-num">Practical 02 · Live Interactive Demo</div>
+                <h3>Number List Analyzer Using Arrays &amp; Higher-Order Methods</h3>
+              </div>
+              <span class="status-badge status-ready">Interactive Runner Active</span>
+            </div>
+            <div class="practical-body">
+              <div class="practical-meta-grid">
+                <div class="meta-box">
+                  <div class="meta-box-label">Aim</div>
+                  <p>To accept comma-separated numbers, convert them into an array, and compute count, sum, average, min, max, and even numbers.</p>
+                </div>
+                <div class="meta-box">
+                  <div class="meta-box-label">Problem Statement</div>
+                  <p>Demonstrate string splitting, array mapping, filtering, and reducing on dynamic user input.</p>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Complete JavaScript Code</div>
+                <div class="code-block">
+                  <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">array-analyzer.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+                  <pre><code class="language-js">function analyzeNumbers(rawInput) {
+  const nums = rawInput
+    .split(",")
+    .map((item) => parseFloat(item.trim()))
+    .filter((n) => !Number.isNaN(n));
+
+  const sum = nums.reduce((acc, n) => acc + n, 0);
+  const average = sum / nums.length;
+  const evens = nums.filter((n) => n % 2 === 0);
+
+  return { count: nums.length, sum, average, min: Math.min(...nums), max: Math.max(...nums), evens };
+}</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Live Interactive Demonstration</div>
+                <div class="demo-panel">
+                  <div class="demo-row">
+                    <div class="demo-field">
+                      <label for="demo-array-input">Enter Comma-Separated Numbers</label>
+                      <input type="text" id="demo-array-input" value="12, 45, 8, 29, 16, 33">
+                    </div>
+                    <button type="button" id="demo-array-btn" class="btn btn-dark">Analyze Array</button>
+                  </div>
+                  <div class="demo-output" id="demo-array-out">Click "Analyze Array" to inspect summary statistics.</div>
+                </div>
+              </div>
+
+              <div class="result-banner"><strong>Result:</strong> Successfully processed dynamic array inputs using <code>map()</code>, <code>filter()</code>, and <code>reduce()</code>.</div>
+            </div>
+          </article>
+
+          <!-- JS PRACTICAL 03: DOM & EVENTS -->
+          <article class="practical-card">
+            <div class="practical-header">
+              <div>
+                <div class="practical-num">Practical 03 · Live Interactive Demo</div>
+                <h3>Dynamic Study Task List Using DOM Manipulation &amp; Events</h3>
+              </div>
+              <span class="status-badge status-ready">Interactive Runner Active</span>
+            </div>
+            <div class="practical-body">
+              <div class="practical-meta-grid">
+                <div class="meta-box">
+                  <div class="meta-box-label">Aim</div>
+                  <p>To dynamically create, toggle completion, and delete list elements using DOM APIs and event listeners.</p>
+                </div>
+                <div class="meta-box">
+                  <div class="meta-box-label">Problem Statement</div>
+                  <p>Build an interactive task input where pressing Add or Enter inserts a new item, clicking the text marks it complete, and clicking Remove deletes it.</p>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Live Interactive Demonstration</div>
+                <div class="demo-panel">
+                  <div class="demo-row">
+                    <div class="demo-field">
+                      <label for="demo-task-input">New Study Task</label>
+                      <input type="text" id="demo-task-input" placeholder="e.g., Revise DOM selectors">
+                    </div>
+                    <button type="button" id="demo-task-add" class="btn btn-dark">Add Task</button>
+                    <button type="button" id="demo-task-clear" class="btn btn-outline-dark">Clear All</button>
+                  </div>
+                  <div class="demo-output">
+                    <div style="font-size:0.78rem;color:var(--sage);margin-bottom:0.25rem;">Task List (click task text to strike through):</div>
+                    <ul id="demo-task-list" style="list-style:none;padding:0;margin:0;"></ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="result-banner"><strong>Result:</strong> Verified real-time DOM element creation, toggling, and removal without reloading the browser page.</div>
+            </div>
+          </article>
+
+          <!-- JS PRACTICAL 04: FORM VALIDATION -->
+          <article class="practical-card">
+            <div class="practical-header">
+              <div>
+                <div class="practical-num">Practical 04 · Live Interactive Demo</div>
+                <h3>Client-Side Form Validation With Regular Expressions</h3>
+              </div>
+              <span class="status-badge status-ready">Interactive Runner Active</span>
+            </div>
+            <div class="practical-body">
+              <div class="practical-meta-grid">
+                <div class="meta-box">
+                  <div class="meta-box-label">Aim</div>
+                  <p>To validate user registration inputs before submission using JavaScript event handling and regex pattern matching.</p>
+                </div>
+                <div class="meta-box">
+                  <div class="meta-box-label">Problem Statement</div>
+                  <p>Ensure name has at least 3 characters, email matches a standard format, and password length is at least 6 characters.</p>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Complete JavaScript Code</div>
+                <div class="code-block">
+                  <div class="code-header"><div class="code-meta"><span class="code-lang">JS</span><span class="code-filename">form-validation.js</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+                  <pre><code class="language-js">form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const errors = [];
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  if (nameInput.value.trim().length < 3) errors.push("Name must be >= 3 chars.");
+  if (!emailPattern.test(emailInput.value.trim())) errors.push("Invalid email.");
+  if (passInput.value.length < 6) errors.push("Password must be >= 6 chars.");
+
+  output.textContent = errors.length ? errors.join("\n") : "Validation Passed!";
+});</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Live Interactive Demonstration</div>
+                <div class="demo-panel">
+                  <form id="demo-val-form" novalidate>
+                    <div class="demo-row">
+                      <div class="demo-field">
+                        <label for="demo-val-name">Name (min 3 chars)</label>
+                        <input type="text" id="demo-val-name" placeholder="Enter full name">
+                      </div>
+                      <div class="demo-field">
+                        <label for="demo-val-email">Email</label>
+                        <input type="email" id="demo-val-email" placeholder="student@example.edu">
+                      </div>
+                      <div class="demo-field">
+                        <label for="demo-val-pass">Password (min 6 chars)</label>
+                        <input type="password" id="demo-val-pass" placeholder="Enter password">
+                      </div>
+                      <button type="submit" class="btn btn-dark">Validate Form</button>
+                    </div>
+                  </form>
+                  <div class="demo-output" id="demo-val-out">Fill fields above and click "Validate Form".</div>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Output Screenshot Placeholder</div>
+                <div class="output-box">
+                  <img src="assets/screenshots/javascript-placeholder.svg" alt="JavaScript Practical 04 output placeholder">
+                  <div class="output-caption"><span>Replace with your screenshot: <code>assets/screenshots/js-practical-04.png</code></span></div>
+                </div>
+              </div>
+
+              <div class="result-banner"><strong>Result:</strong> Demonstrated reliable client-side validation with clear error messages prior to form submission.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. LEARNING OUTCOMES -->
+    <section class="section section-white" id="outcomes">
+      <div class="container">
+        <div class="section-header"><span class="eyebrow">Section D</span><h2>Learning Outcomes</h2></div>
+        <div class="card card-static">
+          <ul style="font-size:0.95rem;">
+            <li>Applied variables, operators, conditionals, loops, and functions to solve browser-based programming problems.</li>
+            <li>Manipulated structured data cleanly with arrays, higher-order array methods, and objects.</li>
+            <li>Built dynamic user interactions by combining DOM selection/creation with event listeners.</li>
+            <li>Implemented client-side form validation to prevent invalid submissions and guide users clearly.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. CONCLUSION -->
+    <section class="section section-light" id="conclusion">
+      <div class="container">
+        <article class="card card-dark card-static" style="padding:2rem;">
+          <span class="eyebrow">Section E</span>
+          <h2>Conclusion</h2>
+          <p style="margin-top:0.75rem;max-width:78ch;">
+            JavaScript transformed static HTML and CSS pages into responsive, interactive applications. Mastering core scripting logic, DOM APIs, and event handling forms the essential bridge to backend JavaScript (Node.js) and modern UI libraries (React.js).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <nav class="page-pager" aria-label="Previous and next page">
+      <div class="container pager-grid">
+        <a href="html-css.html" class="pager-link prev"><span class="pager-dir">&larr; Previous Page</span><span class="pager-title">HTML &amp; CSS</span></a>
+        <a href="nodejs.html" class="pager-link next"><span class="pager-dir">Next Page &rarr;</span><span class="pager-title">Node.js</span></a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:0.85rem;"><span class="brand-mark">WT</span><span>Web Tech Portfolio <span class="brand-sub">· 2026</span></span></a>
+          <p style="font-size:0.9rem;max-width:38ch;">Academic Web Technology Portfolio prepared by a Computer Science Engineering student. Designed for clarity, editability, and Google Sites integration.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Core Modules</h4>
+          <ul class="footer-links">
+            <li><a href="html-css.html">HTML &amp; CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+            <li><a href="nodejs.html">Node.js</a></li>
+            <li><a href="react.html">React.js</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Portfolio Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="evaluations.html">Evaluations</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> [Your Full Name] · Computer Science Engineering</span>
+        <span>LEARN. CODE. CREATE.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+  <script src="js/syntax-highlight.js"></script>
+  <script src="js/code-copy.js"></script>
+  <script src="js/js-demos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

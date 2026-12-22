@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML &amp; CSS | Web Technology Academic Portfolio · 2026</title>
+  <meta name="description" content="Complete HTML and CSS academic notes, 15 concepts, practical code implementations, explanations, and output placeholders on one scrollable page.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Web Technology Portfolio Home">
+        <span class="brand-mark">WT</span>
+        <span>Web Tech Portfolio <span class="brand-sub">· 2026</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Me</a></li>
+          <li><a class="nav-link active" href="html-css.html">HTML &amp; CSS</a></li>
+          <li><a class="nav-link" href="javascript.html">JavaScript</a></li>
+          <li><a class="nav-link" href="nodejs.html">Node.js</a></li>
+          <li><a class="nav-link" href="react.html">React.js</a></li>
+          <li><a class="nav-link" href="evaluations.html">Evaluations</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>HTML &amp; CSS</span>
+        </div>
+        <span class="eyebrow">Module 01 · Structure &amp; Styling</span>
+        <h1>HTML &amp; CSS</h1>
+        <p class="hero-lead">
+          All HTML and CSS concepts, practical source code, code explanations, and output screenshot slots are displayed directly on this single scrollable page — no separate theory or lab tabs required.
+        </p>
+        <div class="hero-meta-row">
+          <span class="meta-pill">15 Core Concepts</span>
+          <span class="meta-pill">Editable Practical Cards</span>
+          <span class="meta-pill">Syntax Highlighting + Copy Code</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- IN-PAGE SCROLL JUMP BAR (NOT hidden tabs!) -->
+    <nav class="page-toc" aria-label="Page sections">
+      <div class="container">
+        <ul class="toc-list">
+          <li class="toc-label">Jump to:</li>
+          <li><a class="toc-link active" href="#introduction">A. Introduction</a></li>
+          <li><a class="toc-link" href="#concepts">B. Concepts (15)</a></li>
+          <li><a class="toc-link" href="#practicals">C. Practicals</a></li>
+          <li><a class="toc-link" href="#outcomes">D. Learning Outcomes</a></li>
+          <li><a class="toc-link" href="#conclusion">E. Conclusion</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- A. INTRODUCTION -->
+    <section class="section section-light" id="introduction">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section A</span>
+          <h2>Introduction to HTML &amp; CSS</h2>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:1.5rem;">
+          <article class="card card-static">
+            <h3>What is HTML?</h3>
+            <p style="margin-top:0.6rem;">
+              <strong>HTML (HyperText Markup Language)</strong> is the standard markup language used to structure web pages. It defines the meaning and hierarchy of content using elements such as headings, paragraphs, lists, links, images, tables, and forms.
+            </p>
+          </article>
+
+          <article class="card card-static">
+            <h3>What is CSS?</h3>
+            <p style="margin-top:0.6rem;">
+              <strong>CSS (Cascading Style Sheets)</strong> controls the visual presentation of HTML elements. It defines colours, fonts, spacing, borders, layout grids, and responsive rules that adapt web pages across desktop, tablet, and mobile screens.
+            </p>
+          </article>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-static">
+            <h3>Importance of HTML and CSS</h3>
+            <ul style="margin-top:0.65rem;font-size:0.94rem;color:var(--text-muted);">
+              <li>Provides a universal foundation for every website and web application.</li>
+              <li>Separates <strong>structure</strong> (HTML) from <strong>presentation</strong> (CSS) for easier maintenance.</li>
+              <li>Improves accessibility, screen-reader support, and search engine readability.</li>
+              <li>Enables responsive layouts without needing separate mobile codebases.</li>
+            </ul>
+          </article>
+
+          <article class="card card-static">
+            <h3>Learning Objectives</h3>
+            <ul style="margin-top:0.65rem;font-size:0.94rem;color:var(--text-muted);">
+              <li>Write valid, semantic HTML5 documents using core elements and attributes.</li>
+              <li>Organise structured data with lists, tables, hyperlinks, images, and forms.</li>
+              <li>Style web pages consistently using CSS selectors, box model, and typography.</li>
+              <li>Build multi-device responsive layouts using Flexbox and media queries.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. CONCEPTS LEARNED (15 INDIVIDUAL SECTIONS) -->
+    <section class="section section-white" id="concepts">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section B</span>
+          <h2>Concepts Learned</h2>
+          <p>
+            Fifteen core HTML and CSS topics presented individually with concise academic notes and syntax snippets. All text and code blocks are directly editable in <code>html-css.html</code>.
+          </p>
+        </div>
+
+        <div class="concept-grid">
+          <!-- 1 -->
+          <article class="concept-card" id="concept-structure">
+            <div class="concept-card-head">
+              <span class="concept-num">01</span>
+              <h3>Basic HTML Structure</h3>
+            </div>
+            <p>Every HTML5 document starts with <code>&lt;!DOCTYPE html&gt;</code>, followed by <code>&lt;html&gt;</code> containing <code>&lt;head&gt;</code> (metadata, title, CSS links) and <code>&lt;body&gt;</code> (visible content).</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">skeleton.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello, Web Technology!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="concept-card" id="concept-elements">
+            <div class="concept-card-head">
+              <span class="concept-num">02</span>
+              <h3>HTML Elements &amp; Attributes</h3>
+            </div>
+            <p>An element pairs an opening tag, content, and closing tag (void tags like <code>&lt;img&gt;</code> and <code>&lt;br&gt;</code> have no closing tag). Attributes provide extra metadata inside opening tags.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">elements.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;p id="intro" class="highlight" title="Summary"&gt;
+  Attributes define extra information.
+&lt;/p&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="concept-card" id="concept-headings">
+            <div class="concept-card-head">
+              <span class="concept-num">03</span>
+              <h3>Headings &amp; Paragraphs</h3>
+            </div>
+            <p>HTML provides six heading levels from <code>&lt;h1&gt;</code> (highest importance) to <code>&lt;h6&gt;</code>. Paragraphs use <code>&lt;p&gt;</code>, while inline emphasis uses <code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code>.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">text.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;h1&gt;Main Title&lt;/h1&gt;
+&lt;h2&gt;Section Heading&lt;/h2&gt;
+&lt;p&gt;A paragraph with &lt;strong&gt;important&lt;/strong&gt; text.&lt;/p&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="concept-card" id="concept-lists">
+            <div class="concept-card-head">
+              <span class="concept-num">04</span>
+              <h3>Lists</h3>
+            </div>
+            <p>HTML supports unordered lists (<code>&lt;ul&gt;</code>), ordered lists (<code>&lt;ol&gt;</code>), and description lists (<code>&lt;dl&gt;</code>) to group related items clearly.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">lists.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;ul&gt;
+  &lt;li&gt;HTML5&lt;/li&gt;
+  &lt;li&gt;CSS3&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol&gt;
+  &lt;li&gt;Plan layout&lt;/li&gt;
+  &lt;li&gt;Write markup&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="concept-card" id="concept-links">
+            <div class="concept-card-head">
+              <span class="concept-num">05</span>
+              <h3>Hyperlinks</h3>
+            </div>
+            <p>The anchor tag (<code>&lt;a&gt;</code>) connects internal pages, external URLs, email addresses (<code>mailto:</code>), and section IDs using the <code>href</code> attribute.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">links.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;a href="about.html"&gt;About Me&lt;/a&gt;
+&lt;a href="#practicals"&gt;Jump to Practicals&lt;/a&gt;
+&lt;a href="https://developer.mozilla.org" target="_blank" rel="noopener"&gt;
+  MDN Docs
+&lt;/a&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="concept-card" id="concept-images">
+            <div class="concept-card-head">
+              <span class="concept-num">06</span>
+              <h3>Images</h3>
+            </div>
+            <p>Images are embedded using <code>&lt;img&gt;</code> with <code>src</code> for the file path and <code>alt</code> for accessibility descriptions. Wrapping in <code>&lt;figure&gt;</code> lets you pair images with captions.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">images.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;figure&gt;
+  &lt;img src="assets/screenshots/sample.png" alt="Lab output" width="600"&gt;
+  &lt;figcaption&gt;Figure 1: Sample rendered webpage.&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="concept-card" id="concept-tables">
+            <div class="concept-card-head">
+              <span class="concept-num">07</span>
+              <h3>Tables</h3>
+            </div>
+            <p>Tables display tabular data using <code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, rows (<code>&lt;tr&gt;</code>), header cells (<code>&lt;th&gt;</code>), and data cells (<code>&lt;td&gt;</code>). Merging uses <code>colspan</code> and <code>rowspan</code>.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">table.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;table&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Subject&lt;/th&gt;&lt;th&gt;Credits&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Web Tech&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="concept-card" id="concept-forms">
+            <div class="concept-card-head">
+              <span class="concept-num">08</span>
+              <h3>Forms</h3>
+            </div>
+            <p>Forms collect user input via <code>&lt;form&gt;</code>, paired <code>&lt;label&gt;</code> elements, text/email/password inputs, dropdowns (<code>&lt;select&gt;</code>), checkboxes, radio buttons, and submit buttons.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">form.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;form action="#" method="post"&gt;
+  &lt;label for="email"&gt;Email:&lt;/label&gt;
+  &lt;input type="email" id="email" name="email" required&gt;
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="concept-card" id="concept-css-intro">
+            <div class="concept-card-head">
+              <span class="concept-num">09</span>
+              <h3>CSS Introduction</h3>
+            </div>
+            <p>CSS can be applied in three ways: <strong>inline</strong> (<code>style</code> attribute), <strong>internal</strong> (<code>&lt;style&gt;</code> block), or <strong>external</strong> (recommended <code>&lt;link rel="stylesheet"&gt;</code> for reuse across pages).</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">link-css.html</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-html">&lt;link rel="stylesheet" href="css/style.css"&gt;</code></pre>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="concept-card" id="concept-selectors">
+            <div class="concept-card-head">
+              <span class="concept-num">10</span>
+              <h3>CSS Selectors</h3>
+            </div>
+            <p>Selectors target which HTML elements receive rules: element (<code>p</code>), class (<code>.card</code>), ID (<code>#header</code>), descendant (<code>nav a</code>), and pseudo-classes (<code>:hover</code>).</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">selectors.css</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-css">h1 { color: #101D1A; }
+.card { border-radius: 12px; }
+#hero { background-color: #20352B; }
+a:hover { color: #B5E5C8; }</code></pre>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="concept-card" id="concept-colors">
+            <div class="concept-card-head">
+              <span class="concept-num">11</span>
+              <h3>Colours &amp; Backgrounds</h3>
+            </div>
+            <p>Colours can be declared with HEX (<code>#B5E5C8</code>), RGB/RGBA, or HSL. Strong foreground-to-background contrast improves legibility and accessibility.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">colors.css</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-css">.hero-banner {
+  background-color: #101D1A;
+  color: #F5F7F4;
+  border-bottom: 2px solid #B5E5C8;
+}</code></pre>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="concept-card" id="concept-fonts">
+            <div class="concept-card-head">
+              <span class="concept-num">12</span>
+              <h3>Fonts &amp; Text Styling</h3>
+            </div>
+            <p>Typography properties include <code>font-family</code> (with fallback fonts), <code>font-size</code>, <code>font-weight</code>, <code>line-height</code>, <code>letter-spacing</code>, and <code>text-align</code>.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">typography.css</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-css">body {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}</code></pre>
+            </div>
+          </article>
+
+          <!-- 13 -->
+          <article class="concept-card" id="concept-boxmodel">
+            <div class="concept-card-head">
+              <span class="concept-num">13</span>
+              <h3>Box Model</h3>
+            </div>
+            <p>Every element is a rectangular box made of <strong>content</strong>, <strong>padding</strong> (inner space), <strong>border</strong>, and <strong>margin</strong> (outer space). Using <code>box-sizing: border-box</code> keeps width calculations predictable.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">box-model.css</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-css">.box {
+  box-sizing: border-box;
+  padding: 20px;
+  border: 1px solid #AFC5B7;
+  margin: 16px;
+}</code></pre>
+            </div>
+          </article>
+
+          <!-- 14 -->
+          <article class="concept-card" id="concept-flexbox">
+            <div class="concept-card-head">
+              <span class="concept-num">14</span>
+              <h3>Flexbox &amp; Layouts</h3>
+            </div>
+            <p>Flexbox aligns items cleanly along a row or column using <code>display: flex</code>, <code>justify-content</code>, <code>align-items</code>, <code>flex-wrap</code>, and <code>gap</code>.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">flexbox.css</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-css">.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.5rem;
+}</code></pre>
+            </div>
+          </article>
+
+          <!-- 15 -->
+          <article class="concept-card" id="concept-responsive" style="grid-column: 1 / -1;">
+            <div class="concept-card-head">
+              <span class="concept-num">15</span>
+              <h3>Responsive Design</h3>
+            </div>
+            <p>Responsive web design combines the viewport meta tag, fluid percentages/<code>rem</code> units, CSS Grid/Flexbox wrapping, and <code>@media</code> queries so pages remain readable on mobile phones, tablets, and desktop monitors.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">responsive.css</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-css">@media (max-width: 768px) {
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}</code></pre>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. PRACTICAL IMPLEMENTATIONS -->
+    <section class="section section-light" id="practicals">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section C</span>
+          <h2>Practical Implementations</h2>
+          <p>
+            Each practical card displays its aim, problem statement, complete source code, explanation, output screenshot placeholder, and result directly on the page.
+          </p>
+        </div>
+
+        <div class="callout callout-template" style="margin-bottom:2rem;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <div>
+            <strong>How to Replace These Practicals:</strong> The programs below are editable starter examples matching standard Web Technology labs. Replace the code with your exact submitted lab code and replace each screenshot placeholder with your actual browser screenshot saved in <code>assets/screenshots/</code>.
+          </div>
+        </div>
+
+        <div class="practical-stack">
+          <!-- PRACTICAL 01 -->
+          <article class="practical-card">
+            <div class="practical-header">
+              <div>
+                <div class="practical-num">Practical 01 · Starter Example (Editable)</div>
+                <h3>Semantic Student Timetable Webpage Using HTML Tables &amp; Lists</h3>
+              </div>
+              <span class="status-badge status-template">Replace Screenshot &amp; Verify Lab</span>
+            </div>
+            <div class="practical-body">
+              <div class="practical-meta-grid">
+                <div class="meta-box">
+                  <div class="meta-box-label">Aim</div>
+                  <p>To create a structured academic webpage containing a heading hierarchy, unordered list of subjects, and a weekly timetable using HTML table elements.</p>
+                </div>
+                <div class="meta-box">
+                  <div class="meta-box-label">Problem Statement</div>
+                  <p>Design an HTML5 page displaying a student's core subjects, a hyperlink to course references, and a cleanly labelled timetable grid with merged cells where required.</p>
+                </div>
+              </div>
+
+              <div class="meta-box">
+                <div class="meta-box-label">Concepts Used</div>
+                <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.35rem;">
+                  <span class="tag">HTML5 Skeleton</span>
+                  <span class="tag">Headings &amp; Paragraphs</span>
+                  <span class="tag">Unordered Lists</span>
+                  <span class="tag">Tables (thead/tbody/colspan)</span>
+                  <span class="tag">Hyperlinks</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Complete Source Code</div>
+                <div class="code-block">
+                  <div class="code-header">
+                    <div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">practical-01-timetable.html</span></div>
+                    <button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button>
+                  </div>
+                  <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Semester Timetable&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1&gt;CSE Semester Timetable — 2026&lt;/h1&gt;
+    &lt;p&gt;Prepared using semantic HTML5 elements and tables.&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;Core Subjects&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Web Technology&lt;/li&gt;
+      &lt;li&gt;Database Management Systems&lt;/li&gt;
+      &lt;li&gt;Operating Systems&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;
+
+  &lt;section&gt;
+    &lt;h2&gt;Weekly Schedule&lt;/h2&gt;
+    &lt;table border="1" cellpadding="8" cellspacing="0"&gt;
+      &lt;thead&gt;
+        &lt;tr&gt;
+          &lt;th&gt;Day&lt;/th&gt;
+          &lt;th&gt;09:00 – 10:00&lt;/th&gt;
+          &lt;th&gt;10:00 – 11:00&lt;/th&gt;
+          &lt;th&gt;11:00 – 12:00&lt;/th&gt;
+        &lt;/tr&gt;
+      &lt;/thead&gt;
+      &lt;tbody&gt;
+        &lt;tr&gt;
+          &lt;td&gt;Monday&lt;/td&gt;
+          &lt;td&gt;Web Technology&lt;/td&gt;
+          &lt;td&gt;DBMS&lt;/td&gt;
+          &lt;td&gt;OS&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+          &lt;td&gt;Tuesday&lt;/td&gt;
+          &lt;td colspan="2"&gt;Web Technology Lab&lt;/td&gt;
+          &lt;td&gt;Library&lt;/td&gt;
+        &lt;/tr&gt;
+      &lt;/tbody&gt;
+    &lt;/table&gt;
+  &lt;/section&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;Reference: &lt;a href="https://developer.mozilla.org" target="_blank" rel="noopener"&gt;MDN Web Docs&lt;/a&gt;&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Explanation of the Code</div>
+                <ol class="explanation-list">
+                  <li><code>&lt;header&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code> divide the document into meaningful semantic regions.</li>
+                  <li>An unordered list (<code>&lt;ul&gt;</code>) enumerates the enrolled subjects concisely.</li>
+                  <li><code>&lt;thead&gt;</code> labels the time slots while <code>&lt;tbody&gt;</code> stores the day rows; <code>colspan="2"</code> merges two consecutive slots for the lab session.</li>
+                  <li>The footer includes an external hyperlink opened safely with <code>target="_blank" rel="noopener"</code>.</li>
+                </ol>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Output Screenshot</div>
+                <div class="output-box">
+                  <img src="assets/screenshots/html-css-placeholder.svg" alt="Practical 01 output screenshot placeholder">
+                  <div class="output-caption">
+                    <span><strong>Caption:</strong> [Add your Practical 01 browser output screenshot here]</span>
+                    <span>Path: <code>assets/screenshots/html-practical-01.png</code></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="result-banner">
+                <strong>Result / Conclusion:</strong> Demonstrated structured HTML5 markup combining headings, lists, hyperlinks, and tables with merged cells. <em>(Update this sentence after inserting your final verified output.)</em>
+              </div>
+            </div>
+          </article>
+
+          <!-- PRACTICAL 02 -->
+          <article class="practical-card">
+            <div class="practical-header">
+              <div>
+                <div class="practical-num">Practical 02 · Starter Example (Editable)</div>
+                <h3>Styled Student Registration Form Using HTML Forms &amp; CSS Box Model</h3>
+              </div>
+              <span class="status-badge status-template">Replace Screenshot &amp; Verify Lab</span>
+            </div>
+            <div class="practical-body">
+              <div class="practical-meta-grid">
+                <div class="meta-box">
+                  <div class="meta-box-label">Aim</div>
+                  <p>To design and style a clean registration form using HTML input controls and CSS box model, typography, colour contrast, and focus rules.</p>
+                </div>
+                <div class="meta-box">
+                  <div class="meta-box-label">Problem Statement</div>
+                  <p>Build a centered student workshop registration card capturing full name, email, department dropdown, and submission button with proper spacing and readability.</p>
+                </div>
+              </div>
+
+              <div class="meta-box">
+                <div class="meta-box-label">Concepts Used</div>
+                <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.35rem;">
+                  <span class="tag">HTML Forms</span>
+                  <span class="tag">Labels &amp; Required Inputs</span>
+                  <span class="tag">CSS Selectors</span>
+                  <span class="tag">Box Model</span>
+                  <span class="tag">Fonts &amp; Colours</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Complete Source Code</div>
+                <div class="code-block">
+                  <div class="code-header">
+                    <div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">practical-02-form.html</span></div>
+                    <button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button>
+                  </div>
+                  <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Student Registration&lt;/title&gt;
+  &lt;link rel="stylesheet" href="form-style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;form class="reg-card" action="#" method="post"&gt;
+    &lt;h2&gt;Workshop Registration&lt;/h2&gt;
+
+    &lt;label for="fullName"&gt;Full Name&lt;/label&gt;
+    &lt;input type="text" id="fullName" name="fullName" placeholder="Enter your name" required&gt;
+
+    &lt;label for="email"&gt;Email Address&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" placeholder="student@college.edu" required&gt;
+
+    &lt;label for="dept"&gt;Department&lt;/label&gt;
+    &lt;select id="dept" name="dept"&gt;
+      &lt;option value="CSE"&gt;Computer Science Engineering&lt;/option&gt;
+      &lt;option value="ECE"&gt;Electronics &amp; Communication&lt;/option&gt;
+      &lt;option value="ME"&gt;Mechanical Engineering&lt;/option&gt;
+    &lt;/select&gt;
+
+    &lt;button type="submit"&gt;Register&lt;/button&gt;
+  &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">form-style.css</span></div>
+                    <button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button>
+                  </div>
+                  <pre><code class="language-css">* { box-sizing: border-box; }
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #F5F7F4;
+  padding: 2rem;
+}
+.reg-card {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 1.8rem;
+  background: #FFFFFF;
+  border: 1px solid #AFC5B7;
+  border-radius: 12px;
+}
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #101D1A;
+}
+input, select {
+  width: 100%;
+  padding: 0.65rem;
+  margin-top: 0.35rem;
+  border: 1px solid #AFC5B7;
+  border-radius: 6px;
+}
+button {
+  width: 100%;
+  margin-top: 1.4rem;
+  padding: 0.75rem;
+  background-color: #101D1A;
+  color: #B5E5C8;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Explanation of the Code</div>
+                <ol class="explanation-list">
+                  <li>Each <code>&lt;label for="..."&gt;</code> is paired with its matching input <code>id</code> for usability and accessibility.</li>
+                  <li>HTML5 attributes (<code>type="email"</code> and <code>required</code>) provide built-in client-side checks before submission.</li>
+                  <li><code>box-sizing: border-box</code> ensures padding and borders fit inside the <code>100%</code> width of inputs.</li>
+                </ol>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Output Screenshot</div>
+                <div class="output-box">
+                  <img src="assets/screenshots/html-css-placeholder.svg" alt="Practical 02 output screenshot placeholder">
+                  <div class="output-caption">
+                    <span><strong>Caption:</strong> [Add your Practical 02 rendered form screenshot here]</span>
+                    <span>Path: <code>assets/screenshots/html-practical-02.png</code></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="result-banner">
+                <strong>Result / Conclusion:</strong> Created an accessible HTML registration form styled cleanly using external CSS and box model rules.
+              </div>
+            </div>
+          </article>
+
+          <!-- PRACTICAL 03 -->
+          <article class="practical-card">
+            <div class="practical-header">
+              <div>
+                <div class="practical-num">Practical 03 · Starter Example (Editable)</div>
+                <h3>Responsive Three-Card Layout Using CSS Flexbox &amp; Media Queries</h3>
+              </div>
+              <span class="status-badge status-template">Replace Screenshot &amp; Verify Lab</span>
+            </div>
+            <div class="practical-body">
+              <div class="practical-meta-grid">
+                <div class="meta-box">
+                  <div class="meta-box-label">Aim</div>
+                  <p>To construct a responsive multi-card layout that displays three columns on desktop screens and stacks vertically on mobile devices.</p>
+                </div>
+                <div class="meta-box">
+                  <div class="meta-box-label">Problem Statement</div>
+                  <p>Use CSS Flexbox and a media query breakpoint so three service/course cards align evenly with consistent gaps on wide screens and adapt cleanly below 768px.</p>
+                </div>
+              </div>
+
+              <div class="meta-box">
+                <div class="meta-box-label">Concepts Used</div>
+                <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.35rem;">
+                  <span class="tag">Flexbox</span>
+                  <span class="tag">flex-wrap &amp; gap</span>
+                  <span class="tag">Media Queries</span>
+                  <span class="tag">Responsive Design</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Complete Source Code</div>
+                <div class="code-block">
+                  <div class="code-header">
+                    <div class="code-meta"><span class="code-lang">HTML</span><span class="code-filename">practical-03-flexbox.html</span></div>
+                    <button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button>
+                  </div>
+                  <pre><code class="language-html">&lt;section class="cards"&gt;
+  &lt;article class="card"&gt;&lt;h3&gt;HTML5&lt;/h3&gt;&lt;p&gt;Semantic page structure.&lt;/p&gt;&lt;/article&gt;
+  &lt;article class="card"&gt;&lt;h3&gt;CSS3&lt;/h3&gt;&lt;p&gt;Styling &amp; responsive grids.&lt;/p&gt;&lt;/article&gt;
+  &lt;article class="card"&gt;&lt;h3&gt;JavaScript&lt;/h3&gt;&lt;p&gt;Interactive behaviour.&lt;/p&gt;&lt;/article&gt;
+&lt;/section&gt;</code></pre>
+                </div>
+
+                <div class="code-block">
+                  <div class="code-header">
+                    <div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">flexbox-layout.css</span></div>
+                    <button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button>
+                  </div>
+                  <pre><code class="language-css">.cards {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.card {
+  flex: 1 1 260px;
+  padding: 1.5rem;
+  background-color: #FFFFFF;
+  border: 1px solid #AFC5B7;
+  border-radius: 12px;
+}
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+  }
+}</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Explanation of the Code</div>
+                <ol class="explanation-list">
+                  <li><code>display: flex</code> places the child <code>.card</code> articles horizontally inside the container.</li>
+                  <li><code>flex: 1 1 260px</code> lets each card share available width equally while wrapping neatly below 260px.</li>
+                  <li>The <code>@media (max-width: 768px)</code> rule explicitly switches the axis to a single vertical column on tablets and phones.</li>
+                </ol>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Output Screenshot</div>
+                <div class="output-box">
+                  <img src="assets/screenshots/html-css-placeholder.svg" alt="Practical 03 output screenshot placeholder">
+                  <div class="output-caption">
+                    <span><strong>Caption:</strong> [Add desktop &amp; mobile screenshots of your Flexbox layout]</span>
+                    <span>Path: <code>assets/screenshots/html-practical-03.png</code></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="result-banner">
+                <strong>Result / Conclusion:</strong> Verified how CSS Flexbox and media queries adapt multi-column content smoothly across screen sizes.
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. LEARNING OUTCOMES -->
+    <section class="section section-white" id="outcomes">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section D</span>
+          <h2>Learning Outcomes</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card card-static">
+            <ul style="font-size:0.95rem;color:var(--text-body);">
+              <li>Structured complete HTML5 webpages using semantic landmarks, lists, tables, links, images, and forms.</li>
+              <li>Separated content from styling by maintaining external CSS stylesheets.</li>
+              <li>Applied CSS selectors, colour systems, typography scales, and the box model accurately.</li>
+            </ul>
+          </div>
+          <div class="card card-static">
+            <ul style="font-size:0.95rem;color:var(--text-body);">
+              <li>Designed responsive layouts with Flexbox and media queries that adapt cleanly to mobile screens.</li>
+              <li>Recognised the importance of accessible markup (alt text, paired form labels, contrast).</li>
+              <li>Organised code cleanly for readability and future maintenance.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. CONCLUSION -->
+    <section class="section section-light" id="conclusion">
+      <div class="container">
+        <article class="card card-dark card-static" style="padding:2rem;">
+          <span class="eyebrow">Section E</span>
+          <h2>Conclusion</h2>
+          <p style="margin-top:0.75rem;max-width:78ch;">
+            Studying HTML and CSS built the structural and visual foundation required for every subsequent web technology module in this course. Understanding semantic elements, layout flow, and responsive styling directly prepared me to add dynamic behaviour with JavaScript and build component-driven interfaces with React.js.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <nav class="page-pager" aria-label="Previous and next page">
+      <div class="container pager-grid">
+        <a href="about.html" class="pager-link prev">
+          <span class="pager-dir">&larr; Previous Page</span>
+          <span class="pager-title">About Me</span>
+        </a>
+        <a href="javascript.html" class="pager-link next">
+          <span class="pager-dir">Next Page &rarr;</span>
+          <span class="pager-title">JavaScript</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:0.85rem;">
+            <span class="brand-mark">WT</span>
+            <span>Web Tech Portfolio <span class="brand-sub">· 2026</span></span>
+          </a>
+          <p style="font-size:0.9rem;max-width:38ch;">Academic Web Technology Portfolio prepared by a Computer Science Engineering student. Designed for clarity, editability, and Google Sites integration.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Core Modules</h4>
+          <ul class="footer-links">
+            <li><a href="html-css.html">HTML &amp; CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+            <li><a href="nodejs.html">Node.js</a></li>
+            <li><a href="react.html">React.js</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Portfolio Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="evaluations.html">Evaluations</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> [Your Full Name] · Computer Science Engineering</span>
+        <span>LEARN. CODE. CREATE.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/syntax-highlight.js"></script>
+  <script src="js/code-copy.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

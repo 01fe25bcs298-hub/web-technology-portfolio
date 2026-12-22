@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React.js | Web Technology Academic Portfolio · 2026</title>
+  <meta name="description" content="React.js academic notes, 12 concepts, multi-file practical code blocks, explanations, and output screenshot placeholders.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Web Technology Portfolio Home">
+        <span class="brand-mark">WT</span>
+        <span>Web Tech Portfolio <span class="brand-sub">· 2026</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Me</a></li>
+          <li><a class="nav-link" href="html-css.html">HTML &amp; CSS</a></li>
+          <li><a class="nav-link" href="javascript.html">JavaScript</a></li>
+          <li><a class="nav-link" href="nodejs.html">Node.js</a></li>
+          <li><a class="nav-link active" href="react.html">React.js</a></li>
+          <li><a class="nav-link" href="evaluations.html">Evaluations</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>React.js</span>
+        </div>
+        <span class="eyebrow">Module 04 · Component-Based UI</span>
+        <h1>React.js</h1>
+        <p class="hero-lead">
+          Modern component-driven frontend concepts and multi-file practical code blocks (<code>App.jsx</code>, components, CSS) displayed directly on the page for straightforward reading and evaluation.
+        </p>
+        <div class="hero-meta-row">
+          <span class="meta-pill">12 Core Concepts</span>
+          <span class="meta-pill">Multi-File Stacked Code</span>
+          <span class="meta-pill">Syntax Highlighting + Copy Code</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-toc" aria-label="Page sections">
+      <div class="container">
+        <ul class="toc-list">
+          <li class="toc-label">Jump to:</li>
+          <li><a class="toc-link active" href="#introduction">A. Introduction</a></li>
+          <li><a class="toc-link" href="#concepts">B. Concepts (12)</a></li>
+          <li><a class="toc-link" href="#practicals">C. Practicals</a></li>
+          <li><a class="toc-link" href="#outcomes">D. Learning Outcomes</a></li>
+          <li><a class="toc-link" href="#conclusion">E. Conclusion</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- A. INTRODUCTION -->
+    <section class="section section-light" id="introduction">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section A</span>
+          <h2>Introduction to React.js</h2>
+          <p>
+            <strong>React.js</strong> is a JavaScript library for building dynamic user interfaces using reusable, self-contained <strong>components</strong>. It updates only the parts of the DOM that change, making complex UIs predictable and maintainable.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card card-static">
+            <h3>Component Architecture</h3>
+            <p style="margin-top:0.5rem;font-size:0.93rem;color:var(--text-muted);">Splits pages into small reusable pieces like Navbar, Card, Form, and Footer.</p>
+          </article>
+          <article class="card card-static">
+            <h3>Declarative UI</h3>
+            <p style="margin-top:0.5rem;font-size:0.93rem;color:var(--text-muted);">Describe how the UI should look for any given state; React handles DOM updates automatically.</p>
+          </article>
+          <article class="card card-static">
+            <h3>Virtual DOM</h3>
+            <p style="margin-top:0.5rem;font-size:0.93rem;color:var(--text-muted);">Diffs lightweight in-memory UI trees before updating the real browser DOM efficiently.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. CONCEPTS (12) -->
+    <section class="section section-white" id="concepts">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section B</span>
+          <h2>Concepts Covered</h2>
+          <p>Twelve key React concepts with concise notes and copy-ready snippets.</p>
+        </div>
+
+        <div class="concept-grid">
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">01</span><h3>Introduction to React</h3></div>
+            <p>A frontend library maintained by Meta for building single-page applications (SPAs) with reusable UI components, commonly scaffolded with Vite.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">02</span><h3>Components</h3></div>
+            <p>Functional components are plain JavaScript functions starting with a capital letter that return JSX describing a piece of UI.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JSX</span><span class="code-filename">Greeting.jsx</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-jsx">function Greeting() {
+  return &lt;h2&gt;Welcome to React!&lt;/h2&gt;;
+}
+export default Greeting;</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">03</span><h3>JSX</h3></div>
+            <p>JavaScript XML lets you write HTML-like markup inside JavaScript files. Use <code>className</code> instead of <code>class</code> and wrap JS expressions in <code>{ }</code>.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">04</span><h3>Props</h3></div>
+            <p>Read-only inputs passed from a parent component to a child component, allowing reuse with different data.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JSX</span><span class="code-filename">props.jsx</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-jsx">function Badge({ label }) {
+  return &lt;span className="tag"&gt;{label}&lt;/span&gt;;
+}</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">05</span><h3>State</h3></div>
+            <p>Internal mutable data owned by a component. Whenever state updates via its setter function, React re-renders the component with the new value.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">06</span><h3>Event Handling</h3></div>
+            <p>Events use camelCase attributes like <code>onClick</code> and <code>onChange</code>, passing function references instead of HTML strings.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">07</span><h3>Conditional Rendering</h3></div>
+            <p>Render different UI branches using ternary operators (<code>cond ? &lt;A /&gt; : &lt;B /&gt;</code>) or short-circuit checks (<code>cond &amp;&amp; &lt;A /&gt;</code>).</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">08</span><h3>Lists &amp; Keys</h3></div>
+            <p>Render arrays using <code>.map()</code> and provide a unique, stable <code>key</code> prop on each item so React can track changes accurately.</p>
+            <div class="code-block">
+              <div class="code-header"><div class="code-meta"><span class="code-lang">JSX</span><span class="code-filename">list.jsx</span></div><button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button></div>
+              <pre><code class="language-jsx">{items.map((item) => (
+  &lt;li key={item.id}&gt;{item.name}&lt;/li&gt;
+))}</code></pre>
+            </div>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">09</span><h3><code>useState</code> Hook</h3></div>
+            <p>Declares a reactive state variable and its updater function inside a functional component: <code>const [count, setCount] = useState(0);</code>.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">10</span><h3><code>useEffect</code> Hook</h3></div>
+            <p>Runs side effects such as fetching data, updating <code>document.title</code>, or setting timers after render, controlled by its dependency array <code>[]</code>.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">11</span><h3>React Router <span style="font-size:0.78rem;color:var(--text-muted);font-weight:500;">(If Covered)</span></h3></div>
+            <p>Enables client-side multi-view navigation (<code>&lt;BrowserRouter&gt;</code>, <code>&lt;Routes&gt;</code>, <code>&lt;Route&gt;</code>, <code>&lt;Link&gt;</code>) without full page reloads.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-head"><span class="concept-num">12</span><h3>API Integration <span style="font-size:0.78rem;color:var(--text-muted);font-weight:500;">(If Covered)</span></h3></div>
+            <p>Fetches JSON data from REST APIs using <code>fetch()</code> inside <code>useEffect</code>, handling loading and error states cleanly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. PRACTICAL IMPLEMENTATIONS (SEPARATE FILES DIRECTLY ON PAGE) -->
+    <section class="section section-light" id="practicals">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Section C</span>
+          <h2>Practical Implementations</h2>
+          <p>
+            Every file (<code>App.jsx</code>, component file, and CSS) is displayed in its own clearly labelled code block directly on the page so nothing is hidden behind extra tabs.
+          </p>
+        </div>
+
+        <div class="callout callout-template" style="margin-bottom:2rem;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <div>
+            <strong>Editable React Starter:</strong> Replace these files with your actual performed React lab programs and swap the placeholder with a screenshot from your running React app (e.g., Vite <code>localhost:5173</code>).
+          </div>
+        </div>
+
+        <div class="practical-stack">
+          <article class="practical-card">
+            <div class="practical-header">
+              <div>
+                <div class="practical-num">Practical 01 · Starter Example (Editable)</div>
+                <h3>Reusable Course Cards &amp; Interactive Counter App</h3>
+              </div>
+              <span class="status-badge status-template">Replace Screenshot &amp; Verify Lab</span>
+            </div>
+            <div class="practical-body">
+              <div class="practical-meta-grid">
+                <div class="meta-box">
+                  <div class="meta-box-label">Aim</div>
+                  <p>To build a multi-file React application using functional components, props, list rendering with keys, and state management with <code>useState</code>.</p>
+                </div>
+                <div class="meta-box">
+                  <div class="meta-box-label">Problem Statement</div>
+                  <p>Display a list of Web Technology modules using a reusable <code>CourseCard</code> component alongside an interactive study-session counter supporting increment, decrement, and reset.</p>
+                </div>
+              </div>
+
+              <div class="meta-box">
+                <div class="meta-box-label">Concepts Used</div>
+                <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.35rem;">
+                  <span class="tag">Functional Components</span>
+                  <span class="tag">JSX</span>
+                  <span class="tag">Props</span>
+                  <span class="tag">Lists &amp; Keys</span>
+                  <span class="tag">useState Hook</span>
+                  <span class="tag">Event Handling</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">File 1: App.jsx</div>
+                <div class="code-block">
+                  <div class="code-header">
+                    <div class="code-meta"><span class="code-lang">JSX</span><span class="code-filename">src/App.jsx</span></div>
+                    <button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button>
+                  </div>
+                  <pre><code class="language-jsx">import { useState } from "react";
+import CourseCard from "./components/CourseCard";
+import "./App.css";
+
+const MODULES = [
+  { id: 1, title: "HTML & CSS", topic: "Semantic markup & responsive layout" },
+  { id: 2, title: "JavaScript", topic: "DOM, events & validation" },
+  { id: 3, title: "React.js", topic: "Components, props & hooks" }
+];
+
+export default function App() {
+  const [sessions, setSessions] = useState(0);
+
+  return (
+    &lt;main className="app-shell"&gt;
+      &lt;h1&gt;Web Technology Study Tracker&lt;/h1&gt;
+
+      &lt;section className="counter-box"&gt;
+        &lt;p&gt;Completed Practice Sessions: &lt;strong&gt;{sessions}&lt;/strong&gt;&lt;/p&gt;
+        &lt;button onClick={() =&gt; setSessions(sessions + 1)}&gt;+1 Session&lt;/button&gt;
+        &lt;button onClick={() =&gt; setSessions(Math.max(0, sessions - 1))}&gt;-1&lt;/button&gt;
+        &lt;button onClick={() =&gt; setSessions(0)}&gt;Reset&lt;/button&gt;
+      &lt;/section&gt;
+
+      &lt;section className="card-grid"&gt;
+        {MODULES.map((mod) =&gt; (
+          &lt;CourseCard key={mod.id} title={mod.title} topic={mod.topic} /&gt;
+        ))}
+      &lt;/section&gt;
+    &lt;/main&gt;
+  );
+}</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">File 2: CourseCard.jsx (Reusable Component)</div>
+                <div class="code-block">
+                  <div class="code-header">
+                    <div class="code-meta"><span class="code-lang">JSX</span><span class="code-filename">src/components/CourseCard.jsx</span></div>
+                    <button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button>
+                  </div>
+                  <pre><code class="language-jsx">export default function CourseCard({ title, topic }) {
+  return (
+    &lt;article className="course-card"&gt;
+      &lt;h3&gt;{title}&lt;/h3&gt;
+      &lt;p&gt;{topic}&lt;/p&gt;
+    &lt;/article&gt;
+  );
+}</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">File 3: App.css</div>
+                <div class="code-block">
+                  <div class="code-header">
+                    <div class="code-meta"><span class="code-lang">CSS</span><span class="code-filename">src/App.css</span></div>
+                    <button type="button" class="copy-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span></button>
+                  </div>
+                  <pre><code class="language-css">.app-shell { max-width: 900px; margin: 2rem auto; padding: 1.5rem; font-family: system-ui, sans-serif; }
+.counter-box { background: #101D1A; color: #F5F7F4; padding: 1.25rem; border-radius: 12px; margin: 1.2rem 0; }
+.counter-box button { margin-right: 0.5rem; padding: 0.45rem 0.9rem; border-radius: 6px; border: none; background: #B5E5C8; color: #101D1A; font-weight: 600; cursor: pointer; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.course-card { padding: 1.2rem; border: 1px solid #AFC5B7; border-radius: 10px; background: #FFFFFF; }</code></pre>
+                </div>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Logical Explanation</div>
+                <ol class="explanation-list">
+                  <li><code>useState(0)</code> stores the session count inside <code>App.jsx</code>; button <code>onClick</code> handlers update it and prevent negative values using <code>Math.max(0, ...)</code>.</li>
+                  <li><code>MODULES.map(...)</code> renders one reusable <code>CourseCard</code> per module, assigning each item a unique <code>key={mod.id}</code>.</li>
+                  <li><code>CourseCard.jsx</code> destructures <code>{ title, topic }</code> from props, keeping presentation clean and decoupled from data.</li>
+                </ol>
+              </div>
+
+              <div>
+                <div class="practical-section-title">Output Screenshot Placeholder</div>
+                <div class="output-box">
+                  <img src="assets/screenshots/react-placeholder.svg" alt="React Practical 01 output screenshot placeholder">
+                  <div class="output-caption">
+                    <span><strong>Caption:</strong> [Insert screenshot of your running React app]</span>
+                    <span>Suggested path: <code>assets/screenshots/react-practical-01.png</code></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="result-banner">
+                <strong>Result:</strong> Demonstrated component reuse with props, list rendering with keys, and reactive state updates via <code>useState</code>. <em>(Replace screenshot and verify in your local React setup before submission.)</em>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. LEARNING OUTCOMES -->
+    <section class="section section-white" id="outcomes">
+      <div class="container">
+        <div class="section-header"><span class="eyebrow">Section D</span><h2>Learning Outcomes</h2></div>
+        <div class="card card-static">
+          <ul style="font-size:0.95rem;">
+            <li>Decomposed user interfaces into modular, reusable React functional components.</li>
+            <li>Passed data cleanly via props and managed interactive component state using <code>useState</code>.</li>
+            <li>Rendered dynamic lists accurately using <code>.map()</code> with unique <code>key</code> attributes.</li>
+            <li>Understood side-effect patterns with <code>useEffect</code> and foundations for routing and API fetching.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. CONCLUSION -->
+    <section class="section section-light" id="conclusion">
+      <div class="container">
+        <article class="card card-dark card-static" style="padding:2rem;">
+          <span class="eyebrow">Section E</span>
+          <h2>Conclusion</h2>
+          <p style="margin-top:0.75rem;max-width:78ch;">
+            React.js brought together everything studied in HTML, CSS, and JavaScript into a structured component architecture suited for larger modern applications. Keeping each file visible side by side makes the data flow between parent components, props, and styles easy to review.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <nav class="page-pager" aria-label="Previous and next page">
+      <div class="container pager-grid">
+        <a href="nodejs.html" class="pager-link prev"><span class="pager-dir">&larr; Previous Page</span><span class="pager-title">Node.js</span></a>
+        <a href="evaluations.html" class="pager-link next"><span class="pager-dir">Next Page &rarr;</span><span class="pager-title">Evaluations</span></a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:0.85rem;"><span class="brand-mark">WT</span><span>Web Tech Portfolio <span class="brand-sub">· 2026</span></span></a>
+          <p style="font-size:0.9rem;max-width:38ch;">Academic Web Technology Portfolio prepared by a Computer Science Engineering student. Designed for clarity, editability, and Google Sites integration.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Core Modules</h4>
+          <ul class="footer-links">
+            <li><a href="html-css.html">HTML &amp; CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+            <li><a href="nodejs.html">Node.js</a></li>
+            <li><a href="react.html">React.js</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Portfolio Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="evaluations.html">Evaluations</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> [Your Full Name] · Computer Science Engineering</span>
+        <span>LEARN. CODE. CREATE.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+  <script src="js/syntax-highlight.js"></script>
+  <script src="js/code-copy.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

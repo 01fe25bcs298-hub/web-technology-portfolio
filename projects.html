@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Web Technology Academic Portfolio · 2026</title>
+  <meta name="description" content="Editable project gallery with screenshot placeholders, expandable details, technologies, contributions, and live add/edit/remove manager.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Web Technology Portfolio Home">
+        <span class="brand-mark">WT</span>
+        <span>Web Tech Portfolio <span class="brand-sub">· 2026</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Me</a></li>
+          <li><a class="nav-link" href="html-css.html">HTML &amp; CSS</a></li>
+          <li><a class="nav-link" href="javascript.html">JavaScript</a></li>
+          <li><a class="nav-link" href="nodejs.html">Node.js</a></li>
+          <li><a class="nav-link" href="react.html">React.js</a></li>
+          <li><a class="nav-link" href="evaluations.html">Evaluations</a></li>
+          <li><a class="nav-link active" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Projects</span>
+        </div>
+        <span class="eyebrow">Project Showcase</span>
+        <h1>Projects</h1>
+        <p class="hero-lead">
+          An editable showcase of academic and personal web development projects. Replace screenshot placeholders with real captures from your built websites before publishing or presenting.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="callout callout-mint" style="margin-bottom:1.75rem;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <div>
+            <strong>How to Manage Projects:</strong> Use <strong>+ Add Project</strong>, <strong>Edit</strong>, or <strong>Remove</strong> below to preview changes immediately in your browser. To save updates permanently for all visitors (including Google Sites), edit the <code>DEFAULT_PROJECTS</code> list in <code>js/projects-data.js</code> and save your real screenshots inside <code>assets/screenshots/</code>.
+          </div>
+        </div>
+
+        <!-- TOOLBAR -->
+        <div class="projects-toolbar">
+          <div class="filter-pills" id="project-filters" aria-label="Filter projects by category"></div>
+          <div class="btn-group">
+            <button type="button" class="btn btn-primary btn-sm" id="add-project-btn">+ Add Project</button>
+            <button type="button" class="btn btn-outline-dark btn-sm" id="export-projects-btn">Export Backup JSON</button>
+            <button type="button" class="btn btn-outline-dark btn-sm" id="reset-projects-btn">Reset Defaults</button>
+          </div>
+        </div>
+
+        <!-- DYNAMIC PROJECT CARDS GRID -->
+        <div class="grid-3" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- PERMANENT EDITING GUIDE -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="card card-static" style="background-color:var(--bg-light);">
+          <h3>Quick Guide: Replacing Project Screenshots Permanently</h3>
+          <ol style="margin-top:0.75rem;font-size:0.94rem;color:var(--text-body);">
+            <li>Take screenshots of your completed website pages and save them inside <code>assets/screenshots/</code> (e.g., <code>my-project-home.png</code>).</li>
+            <li>Open <code>js/projects-data.js</code> in VS Code / Antigravity.</li>
+            <li>Change <code>thumbnail</code> and <code>gallery</code> paths to point to your new PNG/JPG filenames.</li>
+            <li>Update <code>name</code>, <code>shortDescription</code>, <code>technologies</code>, <code>features</code>, <code>contribution</code>, <code>liveUrl</code>, and <code>repoUrl</code>.</li>
+            <li>Click <strong>Reset Defaults</strong> above (if you previously edited in the browser) and refresh to verify!</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-pager" aria-label="Previous and next page">
+      <div class="container pager-grid">
+        <a href="evaluations.html" class="pager-link prev"><span class="pager-dir">&larr; Previous Page</span><span class="pager-title">Evaluations</span></a>
+        <a href="contact.html" class="pager-link next"><span class="pager-dir">Next Page &rarr;</span><span class="pager-title">Contact</span></a>
+      </div>
+    </nav>
+  </main>
+
+  <!-- ADD / EDIT PROJECT MODAL -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="project-modal-title">Add New Project</h3>
+        <button type="button" class="modal-close" id="close-project-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <form class="modal-body" id="project-form">
+        <input type="hidden" id="pf-id">
+        <div class="demo-field">
+          <label for="pf-name">Project Name *</label>
+          <input type="text" id="pf-name" required placeholder="e.g., Campus Event Portal">
+        </div>
+        <div class="grid-2" style="gap:0.9rem;">
+          <div class="demo-field">
+            <label for="pf-category">Category</label>
+            <input type="text" id="pf-category" placeholder="HTML &amp; CSS / JavaScript / React">
+          </div>
+          <div class="demo-field">
+            <label for="pf-status">Status Label</label>
+            <input type="text" id="pf-status" placeholder="Completed / In Progress">
+          </div>
+        </div>
+        <div class="demo-field">
+          <label for="pf-thumb">Thumbnail Screenshot Path or URL</label>
+          <input type="text" id="pf-thumb" placeholder="assets/screenshots/project-1.png">
+        </div>
+        <div class="demo-field">
+          <label for="pf-desc">Short Description *</label>
+          <textarea id="pf-desc" rows="2" required placeholder="Brief summary of the project and its goal."></textarea>
+        </div>
+        <div class="demo-field">
+          <label for="pf-tech">Technologies Used (comma-separated)</label>
+          <input type="text" id="pf-tech" placeholder="HTML5, CSS3, JavaScript">
+        </div>
+        <div class="demo-field">
+          <label for="pf-features">Main Features (one per line)</label>
+          <textarea id="pf-features" rows="3" placeholder="Responsive navbar&#10;Interactive search&#10;Validated contact form"></textarea>
+        </div>
+        <div class="demo-field">
+          <label for="pf-contribution">My Contribution</label>
+          <textarea id="pf-contribution" rows="2" placeholder="Describe what you built or designed."></textarea>
+        </div>
+        <div class="grid-2" style="gap:0.9rem;">
+          <div class="demo-field">
+            <label for="pf-live">View Project URL (optional)</label>
+            <input type="url" id="pf-live" placeholder="https://...">
+          </div>
+          <div class="demo-field">
+            <label for="pf-repo">GitHub / Source URL (optional)</label>
+            <input type="url" id="pf-repo" placeholder="https://github.com/...">
+          </div>
+        </div>
+        <div class="demo-field">
+          <label for="pf-gallery">Additional Gallery Screenshot Paths (one per line)</label>
+          <textarea id="pf-gallery" rows="2" placeholder="assets/screenshots/project-1-home.png&#10;assets/screenshots/project-1-about.png"></textarea>
+        </div>
+        <div class="btn-group" style="justify-content:flex-end;margin-top:0.5rem;">
+          <button type="button" class="btn btn-outline-dark btn-sm" id="cancel-project-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Save Project</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:0.85rem;"><span class="brand-mark">WT</span><span>Web Tech Portfolio <span class="brand-sub">· 2026</span></span></a>
+          <p style="font-size:0.9rem;max-width:38ch;">Academic Web Technology Portfolio prepared by a Computer Science Engineering student. Designed for clarity, editability, and Google Sites integration.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Core Modules</h4>
+          <ul class="footer-links">
+            <li><a href="html-css.html">HTML &amp; CSS</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+            <li><a href="nodejs.html">Node.js</a></li>
+            <li><a href="react.html">React.js</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Portfolio Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="evaluations.html">Evaluations</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> [Your Full Name] · Computer Science Engineering</span>
+        <span>LEARN. CODE. CREATE.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

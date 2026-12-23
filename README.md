@@ -1,27 +1,72 @@
-# Google Sites Integration Overview
+# Web Technology Portfolio
 
-This folder explains how to publish your coded **Web Technology Academic Portfolio · 2026** and embed it cleanly inside your **9 existing Google Sites pages**.
+> **Learn. Build. Explore.**
 
-## Important Fact About Google Sites
+A clean, modern, academic Web Technology portfolio focused exclusively on four core web development modules:
 
-Google Sites **cannot** directly import an entire HTML/CSS/JS folder as native, drag-and-drop editable Google Sites pages.
+1. **HTML & CSS** (`html-css.html`)
+2. **JavaScript** (`javascript.html`)
+3. **Node.js** (`nodejs.html`)
+4. **React.js** (`react.html`)
 
-Instead, the professional and maintainable approach is:
+---
 
-1. **Maintain your source code** in Antigravity / VS Code (`index.html`, `css/`, `js/`, `assets/`).
-2. **Host the static site for free** using **GitHub Pages**, **Netlify**, or **Vercel** (gives you a stable `https://` URL).
-3. **Embed each page** inside your corresponding Google Sites page using **Insert → Embed → Embed code** (with our built-in `?embed=true` mode to hide duplicate menus and footers).
+## Active Portfolio Structure
 
-### Difference: Source Code vs Native Google Sites
+```text
+web-technology-portfolio/
+├── index.html                     # Landing page (4 module cards)
+├── html-css.html                  # Module 01: HTML & CSS (15 concepts + 3 practicals)
+├── javascript.html                # Module 02: JavaScript (12 concepts + 4 live demos)
+├── nodejs.html                    # Module 03: Node.js (11 concepts + lab templates)
+├── react.html                     # Module 04: React.js (12 concepts + multi-file code)
+│
+├── css/
+│   ├── style.css                  # Design system, palette & ?embed=true rules
+│   └── responsive.css             # Laptop, tablet & mobile rules
+│
+├── js/
+│   ├── main.js                    # Navigation, active state, TOC spy & ?embed=true
+│   ├── code-copy.js               # One-click copy buttons on code blocks
+│   ├── syntax-highlight.js        # Offline zero-dependency syntax highlighter
+│   └── js-demos.js                # Live interactive runners on javascript.html
+│
+├── assets/
+│   └── screenshots/               # Output screenshot placeholders & README
+│
+├── google-sites/
+│   ├── README.md                  # Google Sites overview
+│   ├── embed-guide.md             # Free hosting & iframe setup
+│   └── page-embed-instructions.md # Ready-to-copy embed snippets for Home + 4 modules
+│
+└── README.md                      # This guide
+```
 
-| Aspect | Coded Website (This Project) | Native Google Sites Blocks |
-| --- | --- | --- |
-| Where you edit text/code | Antigravity / VS Code | Google Sites editor |
-| Syntax highlighting & copy buttons | Built-in | Not available natively |
-| Live interactive JS demos | Built-in | Limited / requires embed |
-| Updating after edits | Save → push/re-deploy → Google Sites updates automatically! | Manual edits inside Google Sites |
+*(Earlier secondary HTML pages remain untouched on disk if you ever need to reference them, but they are completely removed from navigation, footers, and the landing page.)*
 
-## Guides in This Folder
+---
 
-- [`embed-guide.md`](./embed-guide.md) — Step-by-step hosting (GitHub Pages / Netlify) and iframe sizing settings.
-- [`page-embed-instructions.md`](./page-embed-instructions.md) — Ready-to-copy embed code snippets mapped to all 9 of your existing Google Sites pages.
+## How to Run Locally
+
+1. Open `web-technology-portfolio/` in VS Code or Antigravity.
+2. Double-click `index.html` to view it in your browser, or use the VS Code **Live Server** extension.
+
+---
+
+## Colour Palette
+
+| Element | Hex |
+| --- | --- |
+| Main dark background | `#101D1A` |
+| Secondary dark surface | `#20352B` |
+| Accent mint | `#B5E5C8` |
+| Light reading background | `#F5F7F4` |
+| Sage | `#AFC5B7` |
+
+---
+
+## Google Sites Embedding
+
+Every page works independently and supports **`?embed=true`**, which automatically hides the header navigation, footer, in-page TOC jump bar, breadcrumbs, and module pager so embedded Google Sites pages have zero redundant navigation systems.
+
+See [`google-sites/page-embed-instructions.md`](./google-sites/page-embed-instructions.md) for copy-ready `<iframe>` snippets.
